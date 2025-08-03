@@ -1,0 +1,155 @@
+2025-08-02 14:31:27,184 - Analytics Dashboard - ERROR - Error has occurred
+2025-08-02 14:31:27,185 - Analytics Dashboard - ERROR - 'TotalCharges'
+2025-08-02 14:33:01,394 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 14:34:47,489 - Predict Churn - ERROR - [Errno 2] No such file or directory: 'model/churn_model.pkl'
+2025-08-02 14:34:47,489 - Predict Churn - ERROR - Error has occured
+2025-08-02 14:35:12,063 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 14:35:22,463 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 14:35:22,514 - Retrain Model - INFO - Dataframe has been uploaded
+2025-08-02 14:35:22,535 - Retrain Model - INFO - Null values has been dropped
+2025-08-02 14:35:22,540 - Retrain Model - INFO - CustomerID column has been dropped
+2025-08-02 14:35:22,544 - Retrain Model - INFO - Rows: 7032 | Columns: 20
+2025-08-02 14:35:31,978 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 14:35:32,019 - Retrain Model - INFO - Dataframe has been uploaded
+2025-08-02 14:35:32,043 - Retrain Model - INFO - Null values has been dropped
+2025-08-02 14:35:32,049 - Retrain Model - INFO - CustomerID column has been dropped
+2025-08-02 14:35:32,054 - Retrain Model - INFO - Rows: 7032 | Columns: 20
+2025-08-02 14:35:32,271 - Retrain Model - INFO - Model fitting has been completed
+2025-08-02 14:35:32,283 - Retrain Model - INFO - model has been updated
+2025-08-02 14:35:32,290 - Retrain Model - INFO - Selected features model has been updated
+2025-08-02 14:35:34,542 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 14:35:34,605 - Retrain Model - INFO - Dataframe has been uploaded
+2025-08-02 14:35:34,635 - Retrain Model - INFO - Null values has been dropped
+2025-08-02 14:35:34,643 - Retrain Model - INFO - CustomerID column has been dropped
+2025-08-02 14:35:34,645 - Retrain Model - INFO - Rows: 7032 | Columns: 20
+2025-08-02 14:35:36,001 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:35:36,002 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:35:43,875 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:35:43,876 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:35:59,643 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:35:59,644 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:36:03,326 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:36:03,327 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:36:07,570 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:36:07,571 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:36:20,381 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:36:20,382 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:36:28,671 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:36:28,672 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:36:28,950 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:36:28,951 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:36:31,141 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:36:31,142 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:36:33,790 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:36:33,791 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:36:35,226 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:36:35,227 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:36:39,769 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:36:39,770 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:36:40,782 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:36:40,783 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:36:43,490 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:36:43,491 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:45:20,965 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 14:45:44,938 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 14:45:45,033 - Retrain Model - INFO - Dataframe has been uploaded
+2025-08-02 14:45:45,051 - Retrain Model - INFO - Null values has been dropped
+2025-08-02 14:45:45,055 - Retrain Model - INFO - CustomerID column has been dropped
+2025-08-02 14:45:45,058 - Retrain Model - INFO - Rows: 7032 | Columns: 20
+2025-08-02 14:45:48,386 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 14:45:48,476 - Retrain Model - INFO - Dataframe has been uploaded
+2025-08-02 14:45:48,494 - Retrain Model - INFO - Null values has been dropped
+2025-08-02 14:45:48,497 - Retrain Model - INFO - CustomerID column has been dropped
+2025-08-02 14:45:48,499 - Retrain Model - INFO - Rows: 7032 | Columns: 20
+2025-08-02 14:45:48,708 - Retrain Model - INFO - Model fitting has been completed
+2025-08-02 14:45:48,721 - Retrain Model - INFO - model has been updated
+2025-08-02 14:45:48,727 - Retrain Model - INFO - Selected features model has been updated
+2025-08-02 14:45:52,436 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 14:45:52,489 - Retrain Model - INFO - Dataframe has been uploaded
+2025-08-02 14:45:52,510 - Retrain Model - INFO - Null values has been dropped
+2025-08-02 14:45:52,514 - Retrain Model - INFO - CustomerID column has been dropped
+2025-08-02 14:45:52,519 - Retrain Model - INFO - Rows: 7032 | Columns: 20
+2025-08-02 14:45:53,760 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 14:45:53,848 - Retrain Model - INFO - Dataframe has been uploaded
+2025-08-02 14:45:53,867 - Retrain Model - INFO - Null values has been dropped
+2025-08-02 14:45:53,871 - Retrain Model - INFO - CustomerID column has been dropped
+2025-08-02 14:45:53,873 - Retrain Model - INFO - Rows: 7032 | Columns: 20
+2025-08-02 14:45:54,807 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:45:54,811 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:45:56,909 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:45:56,910 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:46:06,178 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 14:46:09,887 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:46:09,888 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:46:12,397 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:46:12,399 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:46:57,617 - Analytics Dashboard - ERROR - Error has occurred
+2025-08-02 14:46:57,618 - Analytics Dashboard - ERROR - 'TotalCharges'
+2025-08-02 14:50:10,095 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:50:10,096 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:50:12,695 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:50:12,696 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:53:09,581 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 15:04:30,745 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 15:04:30,839 - Retrain Model - INFO - Dataframe has been uploaded
+2025-08-02 15:04:30,863 - Retrain Model - INFO - Null values has been dropped
+2025-08-02 15:04:30,869 - Retrain Model - INFO - CustomerID column has been dropped
+2025-08-02 15:04:30,871 - Retrain Model - INFO - Rows: 7032 | Columns: 20
+2025-08-02 15:04:38,263 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 15:04:38,373 - Retrain Model - INFO - Dataframe has been uploaded
+2025-08-02 15:04:38,396 - Retrain Model - INFO - Null values has been dropped
+2025-08-02 15:04:38,400 - Retrain Model - INFO - CustomerID column has been dropped
+2025-08-02 15:04:38,402 - Retrain Model - INFO - Rows: 7032 | Columns: 20
+2025-08-02 15:04:38,679 - Retrain Model - INFO - Model fitting has been completed
+2025-08-02 15:04:38,703 - Retrain Model - INFO - model has been updated
+2025-08-02 15:04:38,708 - Retrain Model - INFO - Selected features model has been updated
+2025-08-02 15:04:41,391 - Predict Churn - INFO - model has been loaded
+2025-08-02 15:04:41,392 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 15:04:43,706 - Predict Churn - INFO - model has been loaded
+2025-08-02 15:04:43,708 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 15:10:18,959 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 15:10:45,308 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 15:10:45,376 - Retrain Model - INFO - Dataframe has been uploaded
+2025-08-02 15:10:45,391 - Retrain Model - INFO - Null values has been dropped
+2025-08-02 15:10:45,399 - Retrain Model - INFO - CustomerID column has been dropped
+2025-08-02 15:10:45,401 - Retrain Model - INFO - Rows: 7032 | Columns: 20
+2025-08-02 15:10:48,567 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 15:10:48,659 - Retrain Model - INFO - Dataframe has been uploaded
+2025-08-02 15:10:48,680 - Retrain Model - INFO - Null values has been dropped
+2025-08-02 15:10:48,683 - Retrain Model - INFO - CustomerID column has been dropped
+2025-08-02 15:10:48,685 - Retrain Model - INFO - Rows: 7032 | Columns: 20
+2025-08-02 15:10:48,907 - Retrain Model - INFO - Model fitting has been completed
+2025-08-02 15:10:48,921 - Retrain Model - INFO - model has been updated
+2025-08-02 15:10:48,929 - Retrain Model - INFO - Selected features model has been updated
+2025-08-02 15:10:49,071 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 15:10:49,145 - Retrain Model - INFO - Dataframe has been uploaded
+2025-08-02 15:10:49,170 - Retrain Model - INFO - Null values has been dropped
+2025-08-02 15:10:49,176 - Retrain Model - INFO - CustomerID column has been dropped
+2025-08-02 15:10:49,180 - Retrain Model - INFO - Rows: 7032 | Columns: 20
+2025-08-02 15:10:49,386 - Retrain Model - INFO - Model fitting has been completed
+2025-08-02 15:10:49,401 - Retrain Model - INFO - model has been updated
+2025-08-02 15:10:49,407 - Retrain Model - INFO - Selected features model has been updated
+2025-08-02 15:10:51,134 - Predict Churn - INFO - model has been loaded
+2025-08-02 15:10:51,136 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 15:10:53,363 - Predict Churn - INFO - model has been loaded
+2025-08-02 15:10:53,364 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 15:22:15,857 - Analytics Dashboard - ERROR - Error has occurred
+2025-08-02 15:22:15,858 - Analytics Dashboard - ERROR - 'TotalCharges'
+2025-08-02 15:22:18,164 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 15:22:25,293 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 15:22:25,372 - Retrain Model - INFO - Dataframe has been uploaded
+2025-08-02 15:22:25,389 - Retrain Model - INFO - Null values has been dropped
+2025-08-02 15:22:25,394 - Retrain Model - INFO - CustomerID column has been dropped
+2025-08-02 15:22:25,398 - Retrain Model - INFO - Rows: 7032 | Columns: 20
+2025-08-02 15:22:27,824 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 15:22:27,959 - Retrain Model - INFO - Dataframe has been uploaded
+2025-08-02 15:22:27,984 - Retrain Model - INFO - Null values has been dropped
+2025-08-02 15:22:27,989 - Retrain Model - INFO - CustomerID column has been dropped
+2025-08-02 15:22:27,994 - Retrain Model - INFO - Rows: 7032 | Columns: 20
+2025-08-02 15:22:28,263 - Retrain Model - INFO - Model fitting has been completed
+2025-08-02 15:22:28,284 - Retrain Model - INFO - model has been updated
+2025-08-02 15:22:28,290 - Retrain Model - INFO - Selected features model has been updated
+2025-08-02 15:22:29,206 - Predict Churn - INFO - model has been loaded
+2025-08-02 15:22:29,208 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 15:22:30,516 - Predict Churn - INFO - model has been loaded
+2025-08-02 15:22:30,517 - Predict Churn - INFO - Feature model has been loaded
